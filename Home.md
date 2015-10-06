@@ -1,0 +1,9 @@
+# Getting started!
+
+### Para rodar o projeto, é preciso antes fazer algumas configurações de ambiente, e o download de alguns componentes.
+
+1º: Fazer o download do [Java 8](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html) e [Maven](http://maven.apache.org/download.cgi), e configura-los de acordo com este [tutorial] (http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
+
+2º: Fazer o download do [NodeJs](http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
+
+3º: Entrar no diretório do projeto, na pasta _`site`_ e rodar os seguintes comandos: `npm install`, `npm install bower` e `bower install`
