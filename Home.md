@@ -6,6 +6,8 @@
 
 2º: Fazer o download do [NodeJs](http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 
-3º: Entrar no diretório do projeto, na pasta _`site`_ e rodar os seguintes comandos: `npm install`, `npm install bower` e `bower install`
+3º: Fazer o download do [WampServer](http://www.wampserver.com/en/)
 
-4º: Com o projeto já aberto no eclipse, 
+4º: Entrar no diretório do projeto, na pasta _`site`_ e rodar os seguintes comandos: `npm install`, `npm install bower` e `bower install`
+
+5º: Com o projeto já aberto no eclipse, 
