@@ -2,12 +2,14 @@
 
 ### Para rodar o projeto, é preciso antes fazer algumas configurações de ambiente, e o download de alguns componentes.
 
-1º: Fazer o download do [Java 8](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html) e [Maven](http://maven.apache.org/download.cgi), e configura-los de acordo com este [tutorial] (http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
+1º: Fazer o download do [Java 8](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html) e [Maven](http://maven.apache.org/download.cgi), e configura-los de acordo com este [tutorial] (http://www.mkyong.com/maven/how-to-install-maven-in-windows/).
 
-2º: Fazer o download do [NodeJs](http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
+2º: Fazer o download do [NodeJs](http://www.mkyong.com/maven/how-to-install-maven-in-windows/).
 
-3º: Fazer o download do [WampServer](http://www.wampserver.com/en/)
+3º: Fazer o download do [WampServer](http://www.wampserver.com/en/).
 
-4º: Entrar no diretório do projeto, na pasta _`site`_ e rodar os seguintes comandos: `npm install`, `npm install bower` e `bower install`
+4º: Após rodar o WampServer, clicar no ícone na barra de tarefas e abrir o phpMyAdmin, e lá criar um novo bd com o nome cebolutions.
 
-5º: Com o projeto já aberto no eclipse, 
+5º: Entrar no diretório do projeto, na pasta _`site`_ e rodar os seguintes comandos: `npm install`, `npm install bower` e `bower install`.
+
+6º: Com o projeto já aberto no eclipse, abrir e criar uma nova `external tools configuration`; Em `location` colocar o path onde está seu maven, e em `working directory`. Na aba `Enviroment`, criar um new, e preencher da seguinte maneira: `Name: MAVEN_OPTS` , `value: -Djava.compiler=NONE-Xms256m -Xmx256m -XX:+UseParallelGC -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=9090`.
