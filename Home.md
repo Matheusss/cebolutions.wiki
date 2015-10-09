@@ -12,4 +12,8 @@
 
 5º: Entrar no diretório do projeto, na pasta _`site`_ e rodar os seguintes comandos: `npm install`, `npm install bower` e `bower install`.
 
-6º: Com o projeto já aberto no eclipse, abrir e criar uma nova `external tools configuration`; Em `location` colocar o path onde está seu maven, e em `working directory`. Na aba `Enviroment`, criar um new, e preencher da seguinte maneira: `Name: MAVEN_OPTS` , `value: -Djava.compiler=NONE-Xms256m -Xmx256m -XX:+UseParallelGC -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=9090`.
+6º: Com o projeto já aberto no eclipse, abrir e criar uma nova `external tools configuration`; Em `location` colocar o path onde está seu maven, e em `working directory`. Na aba `Enviroment`, criar um new, e preencher da seguinte maneira: `Name: MAVEN_OPTS` , `value: -Djava.compiler=NONE-Xms256m -Xmx256m -XX:+UseParallelGC -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=9090`, e essa parte está concluída.
+
+7º: Ainda no eclipse, abrir e criar uma nova `debug configuration`; Selecionar o path de seu projeto, e preecher `Host: localhost` e `Port: 9090`.
+
+8º: Para finalmente rodar o projeto, rodar o wampServer, executar o item criado no item 6, executar o item criado no item 7, e na pasta `\src\main\webapp\site` executar o cammand `gulp serve`.
