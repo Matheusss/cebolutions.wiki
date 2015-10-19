@@ -12,7 +12,7 @@
 
 5º: Entrar no diretório do projeto, na pasta _`site`_ e rodar os seguintes comandos: `npm install`, `npm install bower` e `bower install`.
 
-6º: Com o projeto já aberto no eclipse, abrir e criar uma nova `external tools configuration`; Em `location` colocar o path onde está seu maven, e em `working directory`. Na aba `Enviroment`, criar um new, e preencher da seguinte maneira: `Name: MAVEN_OPTS` , `value: -Djava.compiler=NONE-Xms256m -Xmx256m -XX:+UseParallelGC -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=9090`, e essa parte está concluída.
+6º: Com o projeto já aberto no eclipse, abrir e criar uma nova `external tools configuration`; Em `location` colocar o path onde está seu maven, e em `working directory` colocar o path do diretorio do projeto; Em `arguments`, colar o seguinte trexo: `clean tomcat7:run -Dspring.profiles.active=dev`. Na aba `Enviroment`, criar um new, e preencher da seguinte maneira: `Name: MAVEN_OPTS` , `value: -Djava.compiler=NONE-Xms256m -Xmx256m -XX:+UseParallelGC -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=9090`, e essa parte está concluída.
 
 7º: Ainda no eclipse, abrir e criar uma nova `debug configuration`; Selecionar o path de seu projeto, e preecher `Host: localhost` e `Port: 9090`.
 
