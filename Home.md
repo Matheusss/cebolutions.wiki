@@ -17,3 +17,6 @@
 7º: Ainda no eclipse, abrir e criar uma nova `debug configuration`; Selecionar o path de seu projeto, e preecher `Host: localhost` e `Port: 9090`.
 
 8º: Para finalmente rodar o projeto, rodar o wampServer, executar o item criado no item 6, executar o item criado no item 7, e na pasta `\src\main\webapp\site` executar o cammand `gulp serve`.
+
+## Obs: 
+**Junto ao projeto existe uma pasta chamada `www` contendo todas as imagens utilizadas no projeto. Para utiliza-las, clicar no icone do wamp server e escolher a opção `www directory`. O conteúdo da nossa pasta _www_ deve ser inserido nessa pasta `www directory` de sua maquina.**
